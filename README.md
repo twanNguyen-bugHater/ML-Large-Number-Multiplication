@@ -6,6 +6,14 @@
 *   Nguyễn Công Toàn - 23127500
 
 ---
+## LƯU Ý QUAN TRỌNG VỀ DỮ LIỆU & MÔ HÌNH (DATASETS & PRE-TRAINED MODELS)
+**Do giới hạn dung lượng lưu trữ của GitHub (tối đa 100MB/file), toàn bộ các thư mục nặng bao gồm Tập dữ liệu (`data/`) và Trọng số mô hình đã huấn luyện (`models/`, `checkpoints/`) KHÔNG được tải lên repository này.**
+
+Để có thể chạy lại mã nguồn, đánh giá mô hình hoặc trực quan hóa kết quả, vui lòng tải toàn bộ tài nguyên trên tại Google Drive công khai của nhóm:
+
+🔗 **[https://drive.google.com/drive/folders/1mFbxaeV__ntd-WFhAYB7TYdATNCT8qdx?usp=drive_link]**
+
+*(Lưu ý: Sau khi tải về, vui lòng đặt các thư mục `data/`, `models/`, `checkpoints/`, `results/` vào cùng thư mục gốc chứa các file `.ipynb` để mã nguồn hoạt động chính xác).*
 
 ## 1. Giới thiệu Tổng quan
 
